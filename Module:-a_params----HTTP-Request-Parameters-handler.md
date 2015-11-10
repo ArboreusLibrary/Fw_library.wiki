@@ -1,0 +1,1 @@
+The main purpose of this module is handling the parameters that retuned from _yaws_api:parse_query(Yaws_arguments)_
